@@ -1,0 +1,89 @@
+:root {
+    /* Colors - Refined Palette */
+    --color-bg-dark: #03050C;
+    --color-bg-card: rgba(255, 255, 255, 0.03);
+    /* Lighter touch for glass */
+    --color-bg-card-hover: rgba(255, 255, 255, 0.07);
+    --color-text-primary: #EEF2FF;
+    --color-text-secondary: #94A3B8;
+    --color-text-tertiary: #64748B;
+
+    /* Accents - Vibrant & Neon */
+    --color-accent-primary: #3B82F6;
+    --color-accent-glow: #60A5FA;
+    --color-accent-secondary: #8B5CF6;
+    --color-accent-tertiary: #EC4899;
+
+    --color-border: rgba(255, 255, 255, 0.08);
+    --color-border-hover: rgba(255, 255, 255, 0.2);
+
+    --color-nav-bg: rgba(3, 5, 12, 0.85);
+    --color-bg-input: rgba(3, 5, 12, 0.6);
+    --color-bg-input: rgba(3, 5, 12, 0.6);
+    --color-bg-input-focus: rgba(3, 5, 12, 0.8);
+    --color-bg-footer: #020308;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+    --gradient-text: linear-gradient(135deg, #E0E7FF 0%, #3B82F6 100%);
+    --gradient-glow: radial-gradient(circle at center, rgba(59, 130, 246, 0.4) 0%, rgba(3, 5, 12, 0) 70%);
+    --gradient-card: linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 100%);
+
+    /* Body Background Gradients (Dark Mode) */
+    --bg-gradient-1: radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 20%);
+    --bg-gradient-2: radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 20%);
+
+    /* Shadows & Glass (Dark Mode Defaults) */
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.08);
+
+    /* Fonts & Typography - Fluid Scaling */
+    --font-primary: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+    /* Could swap for a display font */
+
+    /* Transitions */
+    --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    /* Spacing & Layout */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+}
+
+[data-theme="light"] {
+    --color-bg-dark: #F8FAFC;
+    --color-bg-card: #FFFFFF;
+    --color-bg-card-hover: #F1F5F9;
+    --color-text-primary: #0F172A;
+    --color-text-secondary: #475569;
+    --color-text-tertiary: #94A3B8;
+
+    --color-border: rgba(0, 0, 0, 0.06);
+    --color-border-hover: rgba(0, 0, 0, 0.12);
+    --color-nav-bg: rgba(255, 255, 255, 0.85);
+    --color-bg-input: rgba(255, 255, 255, 0.6);
+    --color-bg-input-focus: rgba(255, 255, 255, 0.9);
+    --color-bg-footer: #F1F5F9;
+    /* Slight contrast from body #F8FAFC */
+
+    --gradient-text: linear-gradient(135deg, #0F172A 0%, #2563EB 100%);
+
+    /* Light Mode Body Gradients (Subtle Aurora) */
+    --bg-gradient-1: radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.05) 0%, transparent 25%);
+    --bg-gradient-2: radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.05) 0%, transparent 25%);
+
+    /* Shadows & Glass (Light Mode Premium) */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.5);
+}
